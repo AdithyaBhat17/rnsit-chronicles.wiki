@@ -1,0 +1,1 @@
+Designed & Developed with <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" height="30" width="30" /> by [Adithya NR](https://adithyabhat.com)
